@@ -9,8 +9,8 @@
 
 | Member | Role |
 |---|---|
-| [Name 1] | Role 1: Topology & Resiliency Lead |
-| [Name 2] | Role 2: REST Automation Lead |
+| Patricia Mae De Lima | Role 1: Topology & Resiliency Lead |
+| Miguel Tuya | Role 2: REST Automation Lead |
 | Kirsten Evan Pimentel | Role 3: Packet Analysis, Documentation & Video Lead |
 
 ## Case Summary
