@@ -104,4 +104,4 @@ Screenshots and explanations are in `Midterm_Report.pdf`.
 
 ## Video Presentation
 
-[Paste video link here]
+[https://asiapacificcollege-my.sharepoint.com/:f:/g/personal/kmpimentel_student_apc_edu_ph/IgBl9TzvTYr_S5xJg7H90qmFAQOsI59pdZ-HCE7mRaqzO8k?e=sjdtNP]
