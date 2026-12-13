@@ -47,7 +47,7 @@ A mid-sized Corporate Enterprise / BPO Hub with five network zones. The goals ar
 | `bpo_switch_13.py` | Ryu Layer-2 OpenFlow 1.3 forwarding app |
 | `midterm_sdn_app.py` | Interactive menu-driven REST application (Module 3B, Python 2.7) |
 | `midterm_capture.pcap` | OpenFlow 1.3 control-plane capture (Module 2) |
-| `Architecture_Topology_Diagram.png` | Architecture & Topology Diagram (Module 1) |
+| `Case_B_SDN_Architecture.drawio.png` | Architecture & Topology Diagram (Module 1) |
 | `Midterm_Report.pdf` | Technical Verification Report |
 
 ## How to Run
